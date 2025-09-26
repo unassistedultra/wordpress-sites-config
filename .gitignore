@@ -1,0 +1,32 @@
+# WordPress Configuration Files
+wp-config*.php
+.htaccess
+
+# Sensitive Data
+*.key
+*.pem
+passwords.txt
+secrets/
+
+# Cache and Logs  
+cache/
+logs/
+*.log
+
+# Uploads (too large)
+uploads/
+wp-content/uploads/
+
+# Temp files
+tmp/
+temp/
+*.tmp
+*.bak
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Database dumps
+*.sql
+*.db
